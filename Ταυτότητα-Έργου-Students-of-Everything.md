@@ -2,7 +2,7 @@
 
 ##Σχήμα αντιπροσωπευτικό του έργου:  
 
-![](https://www.dropbox.com/s/b8972uwc8b41p6a/badge-1.png?dl=0)
+[Κατεβάστε το σχήμα εδώ](https://www.dropbox.com/s/b8972uwc8b41p6a/badge-1.png?dl=0)
  
 
 
