@@ -29,7 +29,7 @@ hello@yong.cc
 * Social Icons (f/b, twitter)
 
 ##Sign Up Form
-Radio button: Είμαι παιδί 
+Radio button: Είμαι παιδί    
 Radio button: Είμαι ενήλικας 
 
 ###Fields για λογαριασμό παιδιού
