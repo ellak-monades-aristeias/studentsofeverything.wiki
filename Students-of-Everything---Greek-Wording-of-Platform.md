@@ -1,4 +1,4 @@
-#Students of Everything Greek Wording
+#Students of Everything
 ##Homepage
 ###Menu
 * Αρχική
