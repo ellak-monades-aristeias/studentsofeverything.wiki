@@ -31,5 +31,5 @@ https://github.com/ellak-monades-aristeias/studentsofeverything.
 http://studentsofeverything.cc (αυτή τη στιγμή βρίσκεται online η alpha έκδοσή του)
 
 ##Κατεβάστε την Ταυτότητα του έργου:
-[Αρχείο Word](https://www.dropbox.com/s/cevi1oerd4g9a6k/%CE%A4%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1%20%CE%88%CF%81%CE%B3%CE%BF%CF%85.docx?dl=0)
+[Αρχείο Word](https://www.dropbox.com/s/cevi1oerd4g9a6k/%CE%A4%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1%20%CE%88%CF%81%CE%B3%CE%BF%CF%85.docx?dl=0)  
 [Αρχείο PDF](https://www.dropbox.com/s/1ktj0qcvpmyh60u/%CE%A4%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1%20%CE%88%CF%81%CE%B3%CE%BF%CF%85.pdf?dl=0)
